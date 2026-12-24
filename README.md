@@ -13,7 +13,7 @@ A small web app for keeping track of tasks.
 HTML, CSS and vanilla JavaScript. Data is stored with `localStorage`. No dependencies or build step.
 
 ## How to run
-1. Clone the repository: `git clone <your-repo-url>`
+1. Clone the repository: `git clone https://github.com/Bhavanish-Mantri/task-manager.git`
 2. Open the project folder.
 3. Open `index.html` in a browser.
 
